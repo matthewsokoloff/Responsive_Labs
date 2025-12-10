@@ -1,0 +1,22 @@
+html, body {
+    height: 100%;
+    width: 100%;
+    font-size: 3.815rem;
+    font-size: clamp(3.815rem, 2.4370202020202014rem + 3.626262626262627vw, 5.61rem);
+}
+
+body {
+    background-color: blue;
+}
+
+@media (min-width: 75rem) and (max-width: 87.5rem) {
+    body{background-color: white;}
+}
+
+@media (min-width: 36rem) and (max-width: 75rem) {
+    body{background-color: purple;}
+}
+
+@media (min-width: 1rem) and (max-width: 36rem) {
+    body{background-color: yellow;}
+}
